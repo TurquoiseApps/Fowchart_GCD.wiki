@@ -5,7 +5,7 @@ Given two positive integers. This flowchart calculates and prints their greatest
 
 
 ## Software
-This flowchart is programmed by Flowgorithm.[Download Flowgorithm](http://www.flowgorithm.org/download/index.html)
+This flowchart is programmed by Flowgorithm. [Download Flowgorithm](http://www.flowgorithm.org/download/index.html)
 
 ## Screenshot
 This flowchart is programmed by Flowgorithm.
